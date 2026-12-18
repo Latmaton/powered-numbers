@@ -2,35 +2,48 @@
 
 Yuchen Ding, Honghu Liu, and Jie Wang
 
-[Download the latest preprint (PDF)](./On-sums-of-powered-numbers.pdf)
-
-[ResearchGate publication page](https://www.researchgate.net/publication/417303404_On_sums_of_powered_numbers)
+[Download the latest preprint (PDF)](./powered_numbers_RG_11.pdf) · [ResearchGate publication page](https://www.researchgate.net/publication/417303404_On_sums_of_powered_numbers)
 
 ## Main results
 
-For a positive integer $m$, let $\rad(m)$ denote the product of its distinct prime divisors. Br\"udern and Robert proved that every integer
-$n\geq4$ can be written as $n=m_1+m_2$ with $m_1,m_2\geq2$ and $\rad(m_i)\leq2\sqrt[4]{27}\sqrt{m_i}$ for $i=1,2$. They conjectured
-that for any fixed real number $\gamma$ and all sufficiently large $n$ one can require $\rad(m_i)\leq\sqrt{m_i}(\log m_i)^\gamma$ for $i=1,2$.
-We prove that there exists an absolute constant $c>0$ such that every sufficiently large integer $n$ has a representation
-$n=m_1+m_2$ with $m_1,m_2\geq2$ and
-$$
- \rad(m_i)\leq
- \frac{\sqrt{m_i}}{(\log\log\log n)^{
- c\frac{\log\log\log\log n}{\log\log\log\log\log n}}}
- \qquad(i=1,2).
-$$
-We also prove that for every $n>9$ with $n\equiv9\pmod{16}$ one can take $\rad(m_i)\leq\sqrt{m_i}$ for $i=1,2$. 
+For a positive integer $m$, let $\operatorname{rad}(m)$ denote the product of its distinct prime divisors. Brüdern and Robert proved that every integer $n\geq4$ can be written as $n=m_1+m_2$ with $m_1,m_2\geq2$ and $\operatorname{rad}(m_i)\leq2\sqrt[4]{27}\sqrt{m_i}$ for $i=1,2$. They conjectured that, for any fixed real number $\gamma$ and all sufficiently large $n$, one can require $\operatorname{rad}(m_i)\leq\sqrt{m_i}(\log m_i)^\gamma$ for $i=1,2$.
 
-For each integer $k\geq3$, we prove that every integer $n\geq2k$ can be written as $n=m_1+\cdots+m_k$ with $m_i\geq2$ and
+We prove that there exists an absolute constant $c>0$ such that every sufficiently large integer $n$ has a representation $n=m_1+m_2$ with $m_1,m_2\geq2$ and
+
 $$
- \rad(m_i)\leq12(9/32)^{1/k}m_i^{1/k}\qquad(1\leq i\leq k).
+\operatorname{rad}(m_i)\leq\sqrt{m_i}\exp\big(-c(\log\log\log n)^2\big)
+\qquad(i=1,2).
 $$
-Finally, for any fixed integer $k\geq2$, real number $\gamma$ and $B>0$, all but
+
+In particular, this settles their conjecture for $\gamma=0$, with a saving exceeding any fixed power of $\log\log n$.
+
+We also prove that every $n>9$ with $n\equiv9\pmod{16}$ has a representation with $\operatorname{rad}(m_i)\leq\sqrt{m_i}$ for $i=1,2$. The integer $9$ has no such representation, and $25$ shows that the coefficient $1$ is best possible in this residue class.
+
+For each integer $k\geq3$, every integer $n\geq2k$ can be written as $n=m_1+\cdots+m_k$ with $m_i\geq2$ and
+
 $$
- O_{k,\gamma,B}\bigg(\frac{X}{(\log X)^B}\bigg).
+\operatorname{rad}(m_i)\leq12(9/32)^{1/k}m_i^{1/k}
+\qquad(1\leq i\leq k).
 $$
+
+Finally, fix an integer $k\geq2$ and a real number $0<c<\sqrt{2}$, and put
+
 $$
-integers $n$ in $[3k,X]$ can be written as $n=m_1+\cdots+m_k$ with $m_i\geq3$ and
+h_k(t)=\sqrt{\frac{2\log t}{k\log\log t}}
+\qquad(t\geq16).
 $$
- \rad(m_i)\leq m_i^{1/k}(\log m_i)^\gamma\qquad(1\leq i\leq k).
+
+For all sufficiently large $X$, all but
+
 $$
+O_{k,c}\bigg(X\exp\bigg(-\frac{\sqrt{2}-c}{2}h_k(X)\bigg)\bigg)
+$$
+
+integers $n$ in $[16k,X]$ can be written as $n=m_1+\cdots+m_k$ with $m_i\geq16$ and
+
+$$
+\operatorname{rad}(m_i)\leq m_i^{1/k}\exp\big(-c h_k(m_i)\big)
+\qquad(1\leq i\leq k).
+$$
+
+In particular, when $k=2$ and $c=1$, this gives an almost-all version of the stronger bound suggested by Brüdern and Robert.
